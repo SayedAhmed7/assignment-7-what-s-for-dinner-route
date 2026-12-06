@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waht's For Dinner</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-utensils"></i>
+                    </span>
+                    <div>
+                        <h4>What's For Dinner</h4>
+                        <p class="header-span">Your daily meal inspiration</p>
+                    </div>
+                </a>
+
+                <div class="d-flex nav-right">
+                    <i class="nav-icons fa-solid fa-bookmark"></i>
+                    <i class="nav-icons fa-solid fa-clock-rotate-left"></i>
+                    <i class="nav-icons fa-solid fa-gear"></i>
+                    <div class="nav-icon">
+                        <img class="w-100 h-100" src="./images/avatar-4.jpg" alt="nav-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="container main-container" id="top">
+        <div class="recipe-card">
+
+            <div class="recipe-image">
+                <img id="recipeImage"
+                    src="https://images.unsplash.com/photo-1612874742237-6526221588e3?auto=format&fit=crop&w=1400&q=85"
+                    alt="Recipe Image">
+
+                <div class="image-rating">
+                    <i class="fa-solid fa-star"></i>
+                    <strong id="rating">4.8</strong>
+                    <span id="reviews">(234 reviews)</span>
+                </div>
+
+                <div class="recipe-info">
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+                        <div>
+                            <span>Prep Time</span>
+                            <h6 id="prepTime">15 min</h6>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fa-solid fa-fire-burner"></i>
+                        </div>
+                        <div>
+                            <span>Cook Time</span>
+                            <h6 id="cookTime">20 min</h6>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <div>
+                            <span>Servings</span>
+                            <h6 id="servings">4 people</h6>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="recipe-content">
+
+                <div class="recipe-heading">
+
+                    <div class="recipe-badges">
+                        <span class="easy-badge" id="difficulty">Easy</span>
+                        <span class="category-badge" id="category">Italian</span>
+                    </div>
+
+                    <h1 id="recipeTitle">Creamy Spaghetti Carbonara</h1>
+
+                    <p id="recipeDescription">
+                        A classic Italian pasta dish with eggs, cheese,
+                        and pancetta. Simple ingredients, incredible flavor!
+                    </p>
+
+                </div>
+
+
+                <input class="tab-radio" type="radio" name="recipe-tab" id="tab-ingredients" checked>
+
+                <input class="tab-radio" type="radio" name="recipe-tab" id="tab-instructions">
+
+                <input class="tab-radio" type="radio" name="recipe-tab" id="tab-nutrition">
+
+                <input class="tab-radio" type="radio" name="recipe-tab" id="tab-tips">
+
+
+                <ul class="nav nav-tabs recipe-tabs" role="tablist">
+
+                    <li class="nav-item">
+                        <label class="nav-link" for="tab-ingredients">
+                            <i class="fa-solid fa-list-check"></i>
+                            Ingredients
+                        </label>
+                    </li>
+
+                    <li class="nav-item">
+                        <label class="nav-link" for="tab-instructions">
+                            <i class="fa-solid fa-book-open"></i>
+                            Instructions
+                        </label>
+                    </li>
+
+                    <li class="nav-item">
+                        <label class="nav-link" for="tab-nutrition">
+                            <i class="fa-solid fa-chart-pie"></i>
+                            Nutrition
+                        </label>
+                    </li>
+
+                    <li class="nav-item">
+                        <label class="nav-link" for="tab-tips">
+                            <i class="fa-solid fa-lightbulb"></i>
+                            Chef's Tips
+                        </label>
+                    </li>
+
+                </ul>
+
+
+                <div class="tab-content recipe-tab-content">
+
+                    <!-- Ingredients -->
+                    <div class="tab-pane" id="ingredients">
+
+                        <div class="ingredient-list" id="ingredientsList">
+
+                            <div class="ingredient-item">
+                                <span class="ingredient-number">1</span>
+                                <span>400g spaghetti pasta</span>
+                            </div>
+
+                            <div class="ingredient-item">
+                                <span class="ingredient-number">2</span>
+                                <span>200g pancetta or bacon</span>
+                            </div>
+
+                            <div class="ingredient-item">
+                                <span class="ingredient-number">3</span>
+                                <span>3 large eggs</span>
+                            </div>
+
+                            <div class="ingredient-item">
+                                <span class="ingredient-number">4</span>
+                                <span>100g Parmesan cheese</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Instructions -->
+                    <div class="tab-pane" id="instructions">
+
+                        <div class="steps-list" id="instructionsList">
+
+                            <div class="step-item">
+                                <span class="step-number">1</span>
+                                <p>Wash and dry romaine lettuce thoroughly.
+                                    Tear into bite-sized pieces.</p>
+                            </div>
+
+                            <div class="step-item">
+                                <span class="step-number">2</span>
+                                <p>Place lettuce in a large salad bowl.</p>
+                            </div>
+
+                            <div class="step-item">
+                                <span class="step-number">3</span>
+                                <p>Add Caesar dressing and toss until evenly coated.</p>
+                            </div>
+
+                            <div class="step-item">
+                                <span class="step-number">4</span>
+                                <p>Add croutons and half the parmesan cheese.
+                                    Toss gently.</p>
+                            </div>
+
+                            <div class="step-item">
+                                <span class="step-number">5</span>
+                                <p>Top with remaining parmesan shavings
+                                    and anchovies if using.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Nutrition -->
+                    <div class="tab-pane" id="nutrition">
+
+                        <div class="nutrition-grid" id="nutritionList">
+
+                            <div class="nutrition-item">
+                                <div class="nutrition-icon calories">
+                                    <i class="fa-solid fa-fire"></i>
+                                </div>
+                                <span>Calories</span>
+                                <h3>320 kcal</h3>
+                            </div>
+
+                            <div class="nutrition-item">
+                                <div class="nutrition-icon protein">
+                                    <i class="fa-solid fa-dumbbell"></i>
+                                </div>
+                                <span>Protein</span>
+                                <h3>12g</h3>
+                            </div>
+
+                            <div class="nutrition-item">
+                                <div class="nutrition-icon carbs">
+                                    <i class="fa-solid fa-wheat-awn"></i>
+                                </div>
+                                <span>Carbohydrates</span>
+                                <h3>18g</h3>
+                            </div>
+
+                            <div class="nutrition-item">
+                                <div class="nutrition-icon fat">
+                                    <i class="fa-solid fa-droplet"></i>
+                                </div>
+                                <span>Fat</span>
+                                <h3>22g</h3>
+                            </div>
+
+                            <div class="nutrition-item">
+                                <div class="nutrition-icon fiber">
+                                    <i class="fa-solid fa-seedling"></i>
+                                </div>
+                                <span>Fiber</span>
+                                <h3>3g</h3>
+                            </div>
+
+                            <div class="nutrition-item">
+                                <div class="nutrition-icon sodium">
+                                    <i class="fa-solid fa-cube"></i>
+                                </div>
+                                <span>Sodium</span>
+                                <h3>680mg</h3>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Chef's Tips -->
+                    <div class="tab-pane" id="tips">
+
+                        <div class="tips-list" id="tipsList">
+
+                            <div class="tips-box">
+                                <i class="fa-solid fa-check"></i>
+                                <p>Use cold, crisp lettuce for best texture</p>
+                            </div>
+
+                            <div class="tips-box">
+                                <i class="fa-solid fa-check"></i>
+                                <p>Make homemade croutons for better flavor</p>
+                            </div>
+
+                            <div class="tips-box">
+                                <i class="fa-solid fa-check"></i>
+                                <p>Add grilled chicken for a complete meal</p>
+                            </div>
+
+                            <div class="tips-box">
+                                <i class="fa-solid fa-check"></i>
+                                <p>Don't dress salad until ready to serve</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="recipe-footer">
+                    <button class="another-recipe-btn" id="anotherRecipeBtn" onclick="changeRecipe()">
+                        Try Another Recipe
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+
+
+    <script src="./js/all.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
